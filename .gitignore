@@ -1,0 +1,10 @@
+venv/
+models/
+temp/
+output/
+IndicTransToolkit/
+__pycache__/
+*.pyc
+*.pth
+*.wav
+*.mp4
